@@ -39,6 +39,16 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 ![UI/UX](https://img.shields.io/badge/UI%2FUX%20Design-FF6B81?style=for-the-badge)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
+
+## ✨ What I Create
+
+![Web Development](https://img.shields.io/badge/WEB%20DEVELOPMENT-3776AB?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/RESPONSIVE%20WEBSITES-1572B6?style=for-the-badge)
+![UI Design](https://img.shields.io/badge/UI%20DESIGN-FF6B81?style=for-the-badge)
+![Social Media](https://img.shields.io/badge/SOCIAL%20MEDIA%20DESIGNS-E4405F?style=for-the-badge)
+![Thumbnails](https://img.shields.io/badge/YOUTUBE%20THUMBNAILS-FF0000?style=for-the-badge)
+![Banners](https://img.shields.io/badge/CREATIVE%20BANNERS-8A2BE2?style=for-the-badge)
+
 ---
 
 ## ✨ What I Create
