@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Mariyam Babbar! 🐆
+# 🍒 Hi, I'm Mariyam Babbar! 🍒
 
 ### Full Stack Developer | Graphic Designer
 
@@ -78,7 +78,7 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 
 ### Thanks for visiting my profile!
 
-*Keep creating. Keep learning. Keep growing.* 🐆
+🍒 *Keep creating. Keep learning. Keep growing.* 🍒
 
 </div>
 
