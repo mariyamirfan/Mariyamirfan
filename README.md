@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Mariyam Babbar! 🍒
+# Hi, I'm Mariyam Babbar! 🐆
 
 ### Full Stack Developer | Graphic Designer
 
@@ -17,15 +17,14 @@ Creating beautiful digital experiences through code and creativity.
 
 Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 
-- 💻 I love building modern and responsive websites.
-- 🎨 I enjoy creating visual designs using Canva.
-- ✨ Exploring AI, automation and creative digital experiences.
-- 🌱 Always learning, creating and improving.
-- 🚀 Working towards becoming a better full-stack developer.
+- I love building modern and responsive websites.
+- I enjoy creating visual designs using Canva.
+- Exploring AI, automation and creative digital experiences.
+- Working towards becoming a better full-stack developer.
 
 ---
 
-## Skills & Technologies
+## ✦ Skills & Technologies
 
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -38,8 +37,10 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 ![AI](https://img.shields.io/badge/AI%20%26%20Automation-8A2BE2?style=for-the-badge)
 ![UI/UX](https://img.shields.io/badge/UI%2FUX%20Design-FF6B81?style=for-the-badge)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-## What I Create
+## ✦ What I Create
 
 ![Web Development](https://img.shields.io/badge/WEB%20DEVELOPMENT-3776AB?style=for-the-badge)
 ![Responsive Design](https://img.shields.io/badge/RESPONSIVE%20WEBSITES-1572B6?style=for-the-badge)
@@ -50,7 +51,7 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 
 ---
 
-## 📊 GitHub Statistics
+## ✦ GitHub Statistics
 
 <div align="center">
 
@@ -60,15 +61,14 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 
 ---
 
-## 🌐 Connect With Me
+## ✦ Connect With Me
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel&logoColor=white)](https://mb-portfolio-weld-rho.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mariyamirfan)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mariyambabbar_97)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mariyam-babar)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@mariyambabbar)
+[![Twitter](https://img.shields.io/badge/TWITTER-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mariyam_babbar)
 
 </div>
 
@@ -76,9 +76,9 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 
 <div align="center">
 
-### ✨ Thanks for visiting my profile!
+### Thanks for visiting my profile!
 
-*Keep creating. Keep learning. Keep growing.* 🍒
+*Keep creating. Keep learning. Keep growing.* 🐆
 
 </div>
 
