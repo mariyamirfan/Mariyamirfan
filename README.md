@@ -1,106 +1,108 @@
-# Hi 👋, I'm Mariyam Babbar
 
-#### 🚀 Full Stack Developer | Graphics Designer | Content Creator | Trading Bot Engineer | AI & Automation Builder
+<div align="center">
 
-I'm a passionate developer and creator who loves building modern digital experiences, AI-powered solutions, trading systems, and beautiful web applications.
+# Hi, I'm Mariyam Babbar! 🍒
 
-✨ At just 14 years old, I have already built 70+ websites and continue exploring new technologies every day.
+### Full Stack Developer | Graphic Designer
 
----
+Creating beautiful digital experiences through code and creativity.
 
-## 💫 About Me
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-black?style=for-the-badge)](https://mb-portfolio-weld-rho.vercel.app/)
 
-- 🌐 Built 70+ Websites
-- 💻 Full Stack Web Developer
-- 🤖 AI & Automation Builder
-- 📈 Trading Bot Engineer
-- 🎨 Graphics Designer
-- 🎬 Content Creator & Video Editor
-- 🚀 Passionate about technology and innovation
-- 📚 Always learning new technologies
+</div>
 
 ---
 
-## 🛠 Tech Stack
+## ✦ About Me
 
-### Frontend
-- HTML
-- CSS
-- JavaScript
-- TypeScript
-- React.js
-- Next.js
+Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 
-### Backend
-- Node.js
-- Express.js
-- MongoDB
-
-### Programming Languages
-- JavaScript
-- TypeScript
-- Python
-
-### Tools & Technologies
-- Git & GitHub
-- VS Code
-- AI Tools
-- Trading Automation
-- REST APIs
-
-### Design & Content
-- Photoshop
-- Canva
-- UI/UX Design
-- Video Editing
-- Content Creation
+- 💻 I love building modern and responsive websites.
+- 🎨 I enjoy creating visual designs using Canva.
+- ✨ Exploring AI, automation and creative digital experiences.
+- 🌱 Always learning, creating and improving.
+- 🚀 Working towards becoming a better full-stack developer.
 
 ---
 
-## 🚀 What I Built
+## 🛠️ Skills & Technologies
 
-✔ Modern Websites
+### 01. Languages
 
-✔ Full Stack Applications
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-✔ Trading Bots
+### 02. Frontend
 
-✔ AI Automation Systems
+![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
-✔ Landing Pages
+### 03. AI & Design
 
-✔ Dashboards
+![AI](https://img.shields.io/badge/AI%20%26%20Automation-8A2BE2?style=for-the-badge)
+![UI/UX](https://img.shields.io/badge/UI%2FUX%20Design-FF6B81?style=for-the-badge)
 
-✔ Portfolio Websites
+### 04. Graphic Design
 
-✔ UI/UX Designs
-
-✔ Personal Branding Assets
-
----
-
-## 🌟 Current Focus
-
-🚀 Full Stack Development
-
-🤖 AI & Automation
-
-📈 Trading Bot Engineering
-
-🎨 Graphics Design
-
-🎬 Content Creation
-
-🌐 Modern Web Applications
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
 ---
 
-## 🤝 Connect With Me
+## ✨ What I Create
 
-- LinkedIn: https://www.linkedin.com/in/mariyam-babar/
-- Email: mariyamirfan110@gmail.com
-- Twitter: https://x.com/mariyam_babbar
+- Responsive Websites
+- Modern User Interfaces
+- UI/UX Designs
+- Social Media Graphics
+- YouTube Thumbnails & Banners
+- Creative Visual Designs
 
 ---
 
-### ✨ Code • Design • Create • Automate • Inspire
+## 🚀 Featured Project
+
+### Personal Portfolio
+
+My personal portfolio website, showcasing my development and graphic design work.
+
+[🌐 Visit My Portfolio](https://mb-portfolio-weld-rho.vercel.app/)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mariyamirfan&show_icons=true&theme=transparent&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=mariyamirfan&theme=transparent&hide_border=true)
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel&logoColor=white)](https://mb-portfolio-weld-rho.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mariyamirfan)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mariyambabbar_97)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mariyam-babar)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@mariyambabbar)
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+*Keep creating. Keep learning. Keep growing.* 🍒
+
+</div>
+
