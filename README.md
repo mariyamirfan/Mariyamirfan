@@ -13,7 +13,7 @@ Creating beautiful digital experiences through code and creativity.
 
 ## ✦ About Me
 
-Hi! I'm **Mariyam Babbar**, a Full Stack Developer and Graphic Designer from Pakistan. I enjoy building modern, responsive websites and creating beautiful digital experiences through code and creativity. I'm passionate about bringing ideas to life, exploring new possibilities, and creating things that are both meaningful and visually engaging. I'm always learning, growing, and working on exciting new projects. ✨
+Hi! I'm **Mariyam Babbar**, a Full Stack Developer and Graphic Designer from Pakistan. I enjoy building modern, responsive websites and creating beautiful digital experiences through code and creativity. I'm passionate about bringing ideas to life, exploring new possibilities, and creating things that are both meaningful and visually engaging. I'm always learning, growing, and working on exciting new projects.
 
 
 ## ✦ Skills & Technologies
