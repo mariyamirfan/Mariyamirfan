@@ -37,7 +37,6 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![AI](https://img.shields.io/badge/AI%20%26%20Automation-8A2BE2?style=for-the-badge)
 ![UI/UX](https://img.shields.io/badge/UI%2FUX%20Design-FF6B81?style=for-the-badge)
-
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
 ---
