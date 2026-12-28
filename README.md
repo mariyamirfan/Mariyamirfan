@@ -33,10 +33,8 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
 ![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
 ![AI](https://img.shields.io/badge/AI%20%26%20Automation-8A2BE2?style=for-the-badge)
 ![UI/UX](https://img.shields.io/badge/UI%2FUX%20Design-FF6B81?style=for-the-badge)
 
