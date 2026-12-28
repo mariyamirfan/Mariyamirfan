@@ -15,12 +15,7 @@ Creating beautiful digital experiences through code and creativity.
 
 ## ✦ About Me
 
-Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
-
-- I love building modern and responsive websites.
-- I enjoy creating visual designs using Canva.
-- Exploring AI, automation and creative digital experiences.
-- Working towards becoming a better full-stack developer.
+Hi! I'm **Mariyam Babbar**, a Full Stack Developer and Graphic Designer from Pakistan. I enjoy building modern, responsive websites and creating beautiful digital experiences through code and creativity. I'm passionate about bringing ideas to life, exploring new possibilities, and creating things that are both meaningful and visually engaging. I'm always learning, growing, and working on exciting new projects. ✨
 
 ---
 
