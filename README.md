@@ -25,7 +25,7 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 
 ---
 
-## 🛠️ Skills & Technologies
+## Skills & Technologies
 
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -39,8 +39,7 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 ![UI/UX](https://img.shields.io/badge/UI%2FUX%20Design-FF6B81?style=for-the-badge)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-
-## ✨ What I Create
+## What I Create
 
 ![Web Development](https://img.shields.io/badge/WEB%20DEVELOPMENT-3776AB?style=for-the-badge)
 ![Responsive Design](https://img.shields.io/badge/RESPONSIVE%20WEBSITES-1572B6?style=for-the-badge)
@@ -51,32 +50,9 @@ Hi! I'm **Mariyam Babbar**, a developer and graphic designer from Pakistan.
 
 ---
 
-## ✨ What I Create
-
-- Responsive Websites
-- Modern User Interfaces
-- UI/UX Designs
-- Social Media Graphics
-- YouTube Thumbnails & Banners
-- Creative Visual Designs
-
----
-
-## 🚀 Featured Project
-
-### Personal Portfolio
-
-My personal portfolio website, showcasing my development and graphic design work.
-
-[🌐 Visit My Portfolio](https://mb-portfolio-weld-rho.vercel.app/)
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mariyamirfan&show_icons=true&theme=transparent&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=mariyamirfan&theme=transparent&hide_border=true)
 
