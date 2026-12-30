@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🍒 Hi, I'm Mariyam Babbar! 
+# Hi, I'm Mariyam Babbar! 🍒
 
 ### Full Stack Developer | Graphic Designer
 
