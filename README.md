@@ -67,7 +67,6 @@ Hi! I'm **Mariyam Babbar**, a Full Stack Developer and Graphic Designer from Pak
 <div align="center">
 
 ### Thanks for visiting my profile!
-
 🍒 *Keep creating. Keep learning. Keep growing.* 🍒
 
 </div>
